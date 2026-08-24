@@ -1,0 +1,1 @@
+=== Combo: crossover=one-point, mutation=some, layers=[10, 7, 5] ===
